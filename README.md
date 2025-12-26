@@ -775,7 +775,7 @@ This project is developed for **educational and demonstration purposes**.
 
 ### Developers
 
-- **Rishi Vedi** - Development & Design
+- **Rishi Vedi** - Development , Frontend & Backend
 - **N. Yaswanth** - Development & Backend
 
 ### Acknowledgments
