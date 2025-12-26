@@ -798,7 +798,7 @@ Thanks to all contributors and users who provided feedback during development.
 For questions, issues, or support:
 
 - **GitHub Issues:** [Create an issue]
-- **Email:** support@marketplace-ai.com 
+- **Email:** aipoweredshopkeepervendor@gmail.com 
 
 ---
 
